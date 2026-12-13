@@ -1,3 +1,7 @@
+## Interests
+
+`Data Analysis` `Machine Learning` `Deep Learning` `Explainable AI` `Generative AI`
+
 ## Tech Stack
 
 ### Languages
